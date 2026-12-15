@@ -1,6 +1,6 @@
 {
   "version": "1.4.1",
-  "url": "https://github.com/EnvAxiom/Project-Shiny/blob/main/ShinyLauncher.msi",
+  "url": "https://github.com/EnvAxiom/Project-Shiny/raw/refs/heads/main/ShinyLauncher.msi",
   "notes": "Bug fixes and new features",
   "required": true
 }
