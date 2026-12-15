@@ -1,6 +1,6 @@
 {
-  "version": "1.5.3",
+  "version": "1.5.5",
   "url": "https://github.com/EnvAxiom/Project-Shiny/raw/refs/heads/main/ShinyLauncher.msi",
-  "notes": "Bug fixes.",
+  "notes": "Brand-new Shiny 'S' logo across the launcher and in-game settings! Redesigned Item Shop & Featured Spotlight with live cosmetic PNGs, fixed item clicking and purchasing, real-time update notifications across every tab, and major game server stability upgrades.",
   "required": true
 }
