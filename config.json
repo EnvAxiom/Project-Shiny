@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
   "url": "https://github.com/EnvAxiom/Project-Shiny/raw/refs/heads/main/ShinyLauncher.msi",
-  "notes": "Bug fixes. More improvements.",
+  "notes": "Friends & Parties tab added to Shiny Launcher! Add friends, accept requests, unadd/block, see Last Played status, and send live 1-on-1 private DMs that sync directly with Fortnite 7.40. Also includes Close Game control, fixed in-game Parties/Friends/Duos, and no more welcome popup.",
   "required": false
 }
