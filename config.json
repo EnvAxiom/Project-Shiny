@@ -1,6 +1,6 @@
 {
-  "version": "1.4.7",
+  "version": "1.5.0",
   "url": "https://github.com/EnvAxiom/Project-Shiny/raw/refs/heads/main/ShinyLauncher.msi",
-  "notes": "Compete tab Fixed. Erased all tournaments.",
+  "notes": "Bug fixes. More improvements.",
   "required": false
 }
