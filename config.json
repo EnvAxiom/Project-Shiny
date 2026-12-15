@@ -1,6 +1,6 @@
 {
-  "version": "1.5.5",
+  "version": "1.6.0",
   "url": "https://github.com/EnvAxiom/Project-Shiny/raw/refs/heads/main/ShinyLauncher.msi",
-  "notes": "Brand-new Shiny 'S' logo across the launcher and in-game settings! Redesigned Item Shop & Featured Spotlight with live cosmetic PNGs, fixed item clicking and purchasing, real-time update notifications across every tab, and major game server stability upgrades.",
+  "notes": "Rebuilt Shiny Launcher as a 100% native DirectX 11 (Dear ImGui) app! Zero WebView2 and zero missing DLLs — installs and runs on every Windows PC right out of the box, with the same layout, Locker tab, live Item Shop PNGs + purchase celebration SFX, Friends & DMs, 1-second live V-Bucks, and real-time updates.",
   "required": true
 }
