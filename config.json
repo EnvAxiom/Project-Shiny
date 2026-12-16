@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.3",
   "url": "https://github.com/EnvAxiom/Project-Shiny/raw/refs/heads/main/ShinyLauncher.msi",
-  "notes": "Cleaner Item Shop purchases (removed fullscreen purchase animation, now shows a clean '<Item> is now in your locker!' notification), fixed button alignment & styling across the launcher, and refined Offline Mode (hides online tabs/V-Bucks and locks settings while keeping Play & Updates working).",
+  "notes": "Bug fixes.",
   "required": true
 }
