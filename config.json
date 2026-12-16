@@ -1,6 +1,6 @@
 {
   "version": "1.6.0",
   "url": "https://github.com/EnvAxiom/Project-Shiny/raw/refs/heads/main/ShinyLauncher.msi",
-  "notes": "Rebuilt Shiny Launcher as a 100% native DirectX 11 (Dear ImGui) app! Zero WebView2 and zero missing DLLs — installs and runs on every Windows PC right out of the box, with the same layout, Locker tab, live Item Shop PNGs + purchase celebration SFX, Friends & DMs, 1-second live V-Bucks, and real-time updates.",
+  "notes": "Cleaner Item Shop purchases (removed fullscreen purchase animation, now shows a clean '<Item> is now in your locker!' notification), fixed button alignment & styling across the launcher, and refined Offline Mode (hides online tabs/V-Bucks and locks settings while keeping Play & Updates working).",
   "required": true
 }
