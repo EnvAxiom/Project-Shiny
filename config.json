@@ -1,5 +1,5 @@
 {
-  "version": "1.7.6",
+  "version": "1.7.7",
   "required": false,
   "url": "https://github.com/EnvAxiom/Project-Shiny/raw/refs/heads/main/ShinyLauncher.msi",
   "notes": "v1.6.5 — True Fortnite Performance Mode:\n- Rebuilt Performance Mode to match real Fortnite Performance Mode for a massive FPS boost.\n- Strips dynamic shadows, light shafts, heavy fog, grass/foliage, decals, and post-processing.\n- Forces low-poly mobile/bubble meshes on player builds and low LODs on world props in-match.\n- Pre-applies native UE4 Scalability.ini and multi-core launch flags (-USEALLAVAILABLECORES) on startup.\n- Cleanly restores your normal graphics when Performance Mode is turned off."
