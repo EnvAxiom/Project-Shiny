@@ -1,6 +1,6 @@
 {
-  "version": "1.6.3",
+  "version": "1.6.4",
   "url": "https://github.com/EnvAxiom/Project-Shiny/raw/refs/heads/main/ShinyLauncher.msi",
-  "notes": "Bug fixes.",
+  "notes": "Cleaned up Compete leaderboard stats and redesigned Kills & Wins into clean separate columns, plus upgraded Admin Match Moderation with custom Reason, By Who, Kick, Ban, and Unban controls.",
   "required": true
 }
